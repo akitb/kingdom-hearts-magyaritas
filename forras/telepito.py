@@ -22,6 +22,7 @@ DATA = HERE / 'forditas.khhu'
 DIGEST = '@DIGEST@'
 TITLE = 'KINGDOM HEARTS -HD 1.5+2.5 ReMIX-'
 KH1 = {'dt/kh1_first','dt/kh1_second','dt/kh1_third','dt/kh1_fourth','dt/Theater'}
+SETS = {'KH1':KH1, 'ReCoM':{'dt/Recom'}, 'Kozos':KH1|{'dt/Recom','SettingMenu'}}
 CHUNK = 4 * 1024 * 1024
 
 
@@ -251,8 +252,8 @@ def install(root, remove=False, check=False):
     require(sha(DATA.read_bytes())==DIGEST,'A magyarítás adatfájlja sérült. Csomagold ki újra a teljes ZIP-et.')
     with zipfile.ZipFile(DATA) as z:
         info = json.loads(z.read('manifest.json'))
-        require(info['format']==1 and info['package'] in ('KH1','Kozos'),'Ismeretlen csomag.')
-        allowed = KH1 | ({'SettingMenu'} if info['package']=='Kozos' else set())
+        require(info['format']==1 and info['package'] in SETS,'Ismeretlen csomag.')
+        allowed = SETS[info['package']]
         require(len(info['files'])==len(allowed) and {a['rel'] for a in info['files']}==allowed, 'Hibás fájllista.')
         old = list(outdated(root,info))
         if old:

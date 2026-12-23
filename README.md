@@ -2,7 +2,7 @@
 
 Ingyenes, gépi (AI) magyar fordítás a **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** PC-s gyűjteményhez.
 
-**[A KH1 tesztverziójának letöltése](https://github.com/akitb/kingdom-hearts-magyaritas/releases/tag/v0.1.0-beta.2)**
+**[A legújabb tesztverzió letöltése (KH1 és Re:Chain of Memories)](https://github.com/akitb/kingdom-hearts-magyaritas/releases/tag/v0.2.0-beta.1)**
 
 Csak a Steames verzióval volt tesztelve. A játékbeli próba most zajlik, ezért a szövegekben és a tördelésben még lehetnek hibák.
 
@@ -11,22 +11,23 @@ Csak a Steames verzióval volt tesztelve. A játékbeli próba most zajlik, ezé
 | Játék | Állapot |
 |---|---|
 | Kingdom Hearts Final Mix (KH1) | Kész, letölthető. A mozi feliratai is elkészültek. A játékbeli próba folyamatban. |
-| Kingdom Hearts Re:Chain of Memories | A nyers fordítás elkészült, az átnézés folyamatban. Még nem telepíthető. |
-| Kingdom Hearts II Final Mix | Még nem kezdődött el. |
+| Kingdom Hearts Re:Chain of Memories | Kész, letölthető. A játékban még nem próbáltuk ki. |
+| Kingdom Hearts II Final Mix | A fordítás folyamatban. Még nem telepíthető. |
 | Kingdom Hearts 358/2 Days (filmek) | Még nem kezdődött el. |
 | Kingdom Hearts Birth by Sleep Final Mix | Még nem kezdődött el. |
 | Kingdom Hearts Re:coded (filmek) | Még nem kezdődött el. |
 
 ## Melyiket töltsd le?
 
-- **[Közös csomag](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.1.0-beta.2/KH_Magyaritas_Kozos_0.1.0-beta.2.zip)** – a KH1-et, a KH1 mozifeliratait és a gyűjtemény közös beállítási menüjét magyarítja. Ha mindent szeretnél, ami eddig elkészült, ezt válaszd.
-- **[Csak KH1](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.1.0-beta.2/KH_Magyaritas_KH1_0.1.0-beta.2.zip)** – a KH1-et és a hozzá tartozó mozifeliratokat magyarítja. A közös beállítások angolul maradnak.
+- **[Közös csomag](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.2.0-beta.1/KH_Magyaritas_Kozos_0.2.0-beta.1.zip)** – a KH1-et, a KH1 mozifeliratait, a Re:Chain of Memoriest és a gyűjtemény közös beállítási menüjét magyarítja. Ha mindent szeretnél, ami eddig elkészült, ezt válaszd.
+- **[Csak KH1](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.2.0-beta.1/KH_Magyaritas_KH1_0.2.0-beta.1.zip)** – a KH1-et és a hozzá tartozó mozifeliratokat magyarítja.
+- **[Csak Re:Chain of Memories](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.2.0-beta.1/KH_Magyaritas_ReCoM_0.2.0-beta.1.zip)** – csak a Re:Chain of Memoriest magyarítja.
 
-Elég az egyik ZIP-et letölteni. A többi játék mindkét változatban angol marad. A többi részhez később külön csomagok is készülnek.
+Elég az egyik ZIP-et letölteni. A közös beállításokat csak a közös csomag magyarítja. A többi játék egyelőre angol marad, azokhoz később készülnek csomagok.
 
 ## Telepítés
 
-1. Windows 64 bites rendszer és a Steam-kiadás szükséges. A játék nyelvét a Steamben állítsd **angolra**. A játék meghajtóján legyen legalább 1,3 GB szabad hely.
+1. Windows 64 bites rendszer és a Steam-kiadás szükséges. A játék nyelvét a Steamben állítsd **angolra**. A játék meghajtóján legyen legalább 1,4 GB szabad hely.
 2. Zárd be a játékot és az indítóját.
 3. A fenti ZIP-et csomagold ki bárhova, például az Asztalra. Jobb kattintás után válaszd az **Az összes kibontása** lehetőséget. A teljes mappára szükség van. A GitHub „Source code” ZIP-je csak a forráskódot tartalmazza.
 4. A kibontott mappában indítsd el a **`TELEPITES.bat`** fájlt. A telepítő megkeresi a játékot. Ha nem találja, add meg a játék `Image` mappájának teljes elérési útját.
