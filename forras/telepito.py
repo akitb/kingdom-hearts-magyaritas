@@ -22,7 +22,8 @@ DATA = HERE / 'forditas.khhu'
 DIGEST = '@DIGEST@'
 TITLE = 'KINGDOM HEARTS -HD 1.5+2.5 ReMIX-'
 KH1 = {'dt/kh1_first','dt/kh1_second','dt/kh1_third','dt/kh1_fourth','dt/Theater'}
-SETS = {'KH1':KH1, 'ReCoM':{'dt/Recom'}, 'Kozos':KH1|{'dt/Recom','SettingMenu'}}
+KH2 = {'dt/kh2_first','dt/kh2_fifth'}
+SETS = {'KH1':KH1, 'ReCoM':{'dt/Recom'}, 'KH2':KH2, 'Kozos':KH1|KH2|{'dt/Recom','SettingMenu'}}
 CHUNK = 4 * 1024 * 1024
 
 
@@ -179,15 +180,18 @@ def apply_state(e, index, extended, tmp):
 
 def outdated(root, info):
     """Files still holding an earlier public version of this translation."""
-    size = {s['rel']:s['new_size'] for s in info['files']}
+    rels = {s['rel'] for s in info['files']}
     for old in info.get('elozo',[]):
-        require(old['rel'] in size, 'Hibás fájllista.')
+        require(old['rel'] in rels, 'Hibás fájllista.')
         hed, pkg = (root/(old['rel']+ext) for ext in ('.hed','.pkg'))
         if not (hed.is_file() and pkg.is_file()):
             continue
-        h, length = sha(hed.read_bytes()), pkg.stat().st_size
-        if h == old['hed_new'] or (h == old['hed_orig'] and length == old['new_size'] != size[old['rel']]):
-            yield old
+        if sha(hed.read_bytes()) not in (old['hed_new'],old['hed_orig']) or pkg.stat().st_size != old['new_size']:
+            continue
+        # Two versions can share the same index and size, only the added data tells them apart.
+        with pkg.open('rb') as f:
+            if digest(f,old['pkg_size'],old['new_size']-old['pkg_size']) == old['add']:
+                yield old
 
 
 def process(root, z, specs, remove, check=False):

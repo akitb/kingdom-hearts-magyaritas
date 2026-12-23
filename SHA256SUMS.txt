@@ -1,3 +1,4 @@
-4a2f91681b492d1a549035cc307c030f02e14ca6c20459670fc24da8fe08733e  KH_Magyaritas_KH1_0.2.0-beta.1.zip
-2597d166ee970d5a532789343fc8e8e643c085323ccdc0e401f20cf52536d7fb  KH_Magyaritas_Kozos_0.2.0-beta.1.zip
-493b7e245427826f1adfbf7601871154d80d9cc3b0306d8a08c2b645502aca51  KH_Magyaritas_ReCoM_0.2.0-beta.1.zip
+e853ea46c0ff40ba70fa9adc469082bdd02bfec705c3103117e76ea7a5c2b8e6  KH_Magyaritas_KH1_0.3.0-beta.1.zip
+030d6de8fce565be9aded262e37fd36c9e34e93b19d9cd877c8108ff965c5e0d  KH_Magyaritas_KH2_0.3.0-beta.1.zip
+076f88374566509340501f1095af9416dbd24d2bb632938905a7bfbcb8b8fb59  KH_Magyaritas_Kozos_0.3.0-beta.1.zip
+e2058d5e5eaaeb85b60c37f1cac15aa9a910e8edfa2a20b41df14f5701ceb643  KH_Magyaritas_ReCoM_0.3.0-beta.1.zip
