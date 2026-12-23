@@ -176,6 +176,74 @@ def apply_state(e, index, extended, tmp):
     replace_index(e,index,tmp)
 
 
+def outdated(root, info):
+    """Files still holding an earlier public version of this translation."""
+    size = {s['rel']:s['new_size'] for s in info['files']}
+    for old in info.get('elozo',[]):
+        require(old['rel'] in size, 'Hibás fájllista.')
+        hed, pkg = (root/(old['rel']+ext) for ext in ('.hed','.pkg'))
+        if not (hed.is_file() and pkg.is_file()):
+            continue
+        h, length = sha(hed.read_bytes()), pkg.stat().st_size
+        if h == old['hed_new'] or (h == old['hed_orig'] and length == old['new_size'] != size[old['rel']]):
+            yield old
+
+
+def process(root, z, specs, remove, check=False):
+    todo = []
+    for spec in specs:
+        print('Ellenőrzés:',spec['rel'],flush=True)
+        a = inspect(root,spec)
+        print('  '+('magyar' if a.active else 'angol'))
+        if (remove and a.extended) or (not remove and not a.active):
+            todo.append(a)
+    if check or not todo:
+        return False
+    need = sum(x.extra*(1 if remove else 2) for x in todo) + 32*1024**2
+    require(shutil.disk_usage(root).free>=need, f'Legalább {need//1024**2+1} MB szabad terület kell a játék meghajtóján.')
+    with tempfile.TemporaryDirectory(dir=root,prefix='KH-hu-') as name, ExitStack() as stack:
+        tmp=Path(name)
+        for e in todo:
+            e.tail = tmp/(e.pkg.name+'.part')
+            if remove:
+                e.after = restore(e.before,e.spec['index'],z,True) if e.active else e.before
+                with e.pkg.open('rb') as src, e.tail.open('xb') as bak:
+                    src.seek(e.base)
+                    shutil.copyfileobj(src,bak,CHUNK)
+                with e.tail.open('rb') as bak:
+                    require(digest(bak,0,e.extra) == e.spec['add'],'Hibás ideiglenes másolat.')
+            elif e.extended:
+                e.after = restore(e.before,e.spec['index'],z)
+            else:
+                print('Összeállítás:',e.label,flush=True)
+                e.after = make_tail(root,e.spec,z,e.tail)
+        game_closed()
+        for e in todo:
+            stack.enter_context(writable(e.pkg))
+            stack.enter_context(writable(e.hed))
+            e.handle = stack.enter_context(e.pkg.open('r+b'))
+            require(e.hed.read_bytes()==e.before and e.handle.seek(0,os.SEEK_END)==e.base+(e.extra if e.extended else 0),
+                    'Időközben változott a játék. Próbáld újra.')
+        started = []
+        try:
+            for e in todo:
+                started.append(e)
+                apply_state(e,e.after,not remove,tmp)
+                print('Kész:',e.label,flush=True)
+        except BaseException as ex:
+            failed = []
+            for e in reversed(started):
+                try:
+                    apply_state(e,e.before,e.extended,tmp)
+                except BaseException:
+                    failed.append(e.label)
+            if failed:
+                raise RuntimeError('A Steam fájlellenőrzése szükséges: '+', '.join(failed)) from ex
+            print('Visszaállítottam a művelet előtti állapotot.')
+            raise
+    return True
+
+
 def install(root, remove=False, check=False):
     root = root.resolve(strict=True)
     require(root.is_dir(),'Nincs ilyen mappa.')
@@ -186,62 +254,18 @@ def install(root, remove=False, check=False):
         require(info['format']==1 and info['package'] in ('KH1','Kozos'),'Ismeretlen csomag.')
         allowed = KH1 | ({'SettingMenu'} if info['package']=='Kozos' else set())
         require(len(info['files'])==len(allowed) and {a['rel'] for a in info['files']}==allowed, 'Hibás fájllista.')
-        todo = []
-        for spec in info['files']:
-            print('Ellenőrzés:',spec['rel'],flush=True)
-            a = inspect(root,spec)
-            print('  '+('magyar' if a.active else 'angol'))
-            if (remove and a.extended) or (not remove and not a.active):
-                todo.append(a)
-        if check:
-            print('Az ellenőrzés sikerült. Semmit sem módosítottam.')
-            return
-        if not todo:
-            print('Már az eredeti állapot van beállítva.' if remove else 'Ez a magyarítás már telepítve van.')
-            return
-        need = sum(x.extra*(1 if remove else 2) for x in todo) + 32*1024**2
-        require(shutil.disk_usage(root).free>=need, f'Legalább {need//1024**2+1} MB szabad terület kell a játék meghajtóján.')
-        with tempfile.TemporaryDirectory(dir=root,prefix='KH-hu-') as name, ExitStack() as stack:
-            tmp=Path(name)
-            for e in todo:
-                e.tail = tmp/(e.pkg.name+'.part')
-                if remove:
-                    e.after = restore(e.before,e.spec['index'],z,True) if e.active else e.before
-                    with e.pkg.open('rb') as src, e.tail.open('xb') as bak:
-                        src.seek(e.base)
-                        shutil.copyfileobj(src,bak,CHUNK)
-                    with e.tail.open('rb') as bak:
-                        require(digest(bak,0,e.extra) == e.spec['add'],'Hibás ideiglenes másolat.')
-                elif e.extended:
-                    e.after = restore(e.before,e.spec['index'],z)
-                else:
-                    print('Összeállítás:',e.label,flush=True)
-                    e.after = make_tail(root,e.spec,z,e.tail)
-            game_closed()
-            for e in todo:
-                stack.enter_context(writable(e.pkg))
-                stack.enter_context(writable(e.hed))
-                e.handle = stack.enter_context(e.pkg.open('r+b'))
-                require(e.hed.read_bytes()==e.before and e.handle.seek(0,os.SEEK_END)==e.base+(e.extra if e.extended else 0),
-                        'Időközben változott a játék. Próbáld újra.')
-            started = []
-            try:
-                for e in todo:
-                    started.append(e)
-                    apply_state(e,e.after,not remove,tmp)
-                    print('Kész:',e.label,flush=True)
-            except BaseException as ex:
-                failed = []
-                for e in reversed(started):
-                    try:
-                        apply_state(e,e.before,e.extended,tmp)
-                    except BaseException:
-                        failed.append(e.label)
-                if failed:
-                    raise RuntimeError('A Steam fájlellenőrzése szükséges: '+', '.join(failed)) from ex
-                print('Visszaállítottam a művelet előtti állapotot.')
-                raise
-    print('A csomagot eltávolítottam.' if remove else 'Sikerült a telepítés. A játék nyelve maradjon angol.')
+        old = list(outdated(root,info))
+        if old:
+            print('Régebbi magyar változat van telepítve.' if check else 'A régebbi magyar változat eltávolítása:')
+            process(root,z,old,True,check)
+        skip = {s['rel'] for s in old} if check or remove else set()
+        changed = process(root,z,[s for s in info['files'] if s['rel'] not in skip],remove,check)
+    if check:
+        print('Az ellenőrzés sikerült. Semmit sem módosítottam.')
+    elif remove:
+        print('A csomagot eltávolítottam.' if changed or old else 'Már az eredeti állapot van beállítva.')
+    else:
+        print('Sikerült a telepítés. A játék nyelve maradjon angol.' if changed else 'Ez a magyarítás már telepítve van.')
 
 
 def main():
