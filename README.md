@@ -32,6 +32,8 @@ Mindegyikben ugyanúgy a `TELEPITES.bat` telepít, és az `ELTAVOLITAS.bat` táv
 | Epic Games (PC) | tervben, még nincs kipróbálva |
 | Konzolok | nem lesz |
 
+**Csak a Steames verzióval tesztelem.** Más változaton nem biztos, hogy működik.
+
 ## Telepítés
 
 1. Töltsd le a legújabb `.zip` fájlt a [Releases](../../releases) oldalról.
