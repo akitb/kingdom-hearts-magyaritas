@@ -1,0 +1,5 @@
+# játékfájl véletlenül se kerüljön fel
+*.pkg
+*.hed
+*.hed.orig
+*.add
