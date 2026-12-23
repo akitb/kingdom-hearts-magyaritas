@@ -1,6 +1,6 @@
 # Kingdom Hearts magyarítás (KH1, Re:CoM, KH2, Days, BbS, Re:coded)
 
-Ingyenes rajongói **magyar fordítás** a Steames **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** gyűjteményhez.
+Ingyenes, **gépi (AI) magyar fordítás** a Steames **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** gyűjteményhez.
 
 > **⚠️ Még készül, egyelőre nincs mit letölteni.** Az első letölthető változat a [Releases](../../releases) oldalon fog megjelenni.
 
@@ -51,8 +51,8 @@ A Kingdom Hearts III és a 2.8 nem része ennek a csomagnak.
 
 ## Jogi tudnivalók
 
-Nem hivatalos, nonprofit rajongói munka, nem áll kapcsolatban a Square Enixszel vagy a Disney-vel. A Kingdom Hearts minden joga a tulajdonosaié. A csomag nem tartalmazza a játékot, és csak a megvásárolt játékkal használható. A fordítás mesterséges intelligencia segítségével készül.
+Nem hivatalos, ingyenes projekt, nem áll kapcsolatban a Square Enixszel vagy a Disney-vel. A Kingdom Hearts minden joga a tulajdonosaié. A csomag nem tartalmazza a játékot, és csak a megvásárolt játékkal használható. A szöveget mesterséges intelligencia (Claude) fordítja, nem ember, ezért lehetnek benne hibák.
 
 ---
 
-**English:** Free, unofficial Hungarian fan translation for the Steam version of KINGDOM HEARTS -HD 1.5+2.5 ReMIX-. Work in progress, nothing to download yet. You need your own copy of the game.
+**English:** Free, unofficial Hungarian machine (AI) translation for the Steam version of KINGDOM HEARTS -HD 1.5+2.5 ReMIX-. Work in progress, nothing to download yet. You need your own copy of the game.
