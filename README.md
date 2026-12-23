@@ -8,7 +8,7 @@ Ingyenes, **gépi (AI) magyar fordítás** a PC-s **KINGDOM HEARTS -HD 1.5+2.5 R
 
 | Játék | Állapot |
 |---|---|
-| Kingdom Hearts Final Mix (KH1) | a nyers fordítás kb. 89%-a megvan, az ellenőrzés folyamatban |
+| Kingdom Hearts Final Mix (KH1) | a nyers fordítás elkészült (7438/7438), a játékbeli próba még hátravan |
 | Kingdom Hearts Re:Chain of Memories | még nem kezdődött el |
 | Kingdom Hearts II Final Mix | még nem kezdődött el |
 | Kingdom Hearts 358/2 Days (filmek) | még nem kezdődött el |
