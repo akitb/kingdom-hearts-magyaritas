@@ -1,49 +1,41 @@
 # Kingdom Hearts magyarítás (KH1, Re:CoM, KH2, Days, BbS, Re:coded)
 
-Ingyenes, **gépi (AI) magyar fordítás** a PC-s **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** gyűjteményhez.
+Ingyenes, gépi (AI) magyar fordítás a **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** PC-s gyűjteményhez.
 
-> **⚠️ Még készül, egyelőre nincs mit letölteni.** Az első változat a [Releases](../../releases) oldalon fog megjelenni.
+**[A KH1 tesztverziójának letöltése](https://github.com/akitb/kingdom-hearts-magyaritas/releases/tag/v0.1.0-beta.1)**
+
+A telepítést és az eltávolítást csak a Steam-verzió fájljainak másolatán teszteltük. A játékbeli próba még hátravan. A szövegekben és a tördelésben lehetnek hibák.
 
 ## Hol tart a fordítás?
 
 | Játék | Állapot |
 |---|---|
-| Kingdom Hearts Final Mix (KH1) | a nyers fordítás elkészült (7438/7438), a játékbeli próba még hátravan |
-| Kingdom Hearts Re:Chain of Memories | még nem kezdődött el |
-| Kingdom Hearts II Final Mix | még nem kezdődött el |
-| Kingdom Hearts 358/2 Days (filmek) | még nem kezdődött el |
-| Kingdom Hearts Birth by Sleep Final Mix | még nem kezdődött el |
-| Kingdom Hearts Re:coded (filmek) | még nem kezdődött el |
+| Kingdom Hearts Final Mix (KH1) | A nyers fordítás elkészült (7438/7438). A mozi feliratai is elkészültek. |
+| Kingdom Hearts Re:Chain of Memories | A szövegek előkészítve, a fordítás még nem kezdődött el. |
+| Kingdom Hearts II Final Mix | Még nem kezdődött el. |
+| Kingdom Hearts 358/2 Days (filmek) | Még nem kezdődött el. |
+| Kingdom Hearts Birth by Sleep Final Mix | Még nem kezdődött el. |
+| Kingdom Hearts Re:coded (filmek) | Még nem kezdődött el. |
 
 ## Melyiket töltsd le?
 
-*Az első kiadás után:*
+- **[Közös csomag](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.1.0-beta.1/KH_Magyaritas_Kozos_0.1.0-beta.1.zip)** – a KH1-et, a KH1 mozifeliratait és a gyűjtemény közös beállítási menüjét magyarítja. Ha mindent szeretnél, ami eddig elkészült, ezt válaszd.
+- **[Csak KH1](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.1.0-beta.1/KH_Magyaritas_KH1_0.1.0-beta.1.zip)** – a KH1-et és a hozzá tartozó mozifeliratokat magyarítja. A közös beállítások angolul maradnak.
 
-- **Közös csomag:** mindent magyarít, ami addig elkészült. Ha nem tudod, melyik kell, ezt válaszd.
-- **Külön csomagok:** csak egy-egy játékot magyarítanak (KH1, Re:CoM, KH2, Days, BbS, Re:coded). Akkor jó, ha a többit angolul szeretnéd hagyni. Több külön csomagot is feltehetsz egymás mellé.
-
-Mindegyikben ugyanúgy a `TELEPITES.bat` telepít, és az `ELTAVOLITAS.bat` távolít el.
-
-## Melyik változathoz jó?
-
-| Változat | Állapot |
-|---|---|
-| Steam (PC) | ehhez készül elsőként |
-| Epic Games (PC) | tervben, még nincs kipróbálva |
-| Konzolok | nem lesz |
-
-**A tesztelés a Steam-verzióra korlátozódik.** A játékbeli próba még hátravan.
+Elég az egyik ZIP-et letölteni. A többi játék mindkét változatban angol marad. A többi részhez később külön csomagok is készülnek.
 
 ## Telepítés
 
-1. Töltsd le a legújabb `.zip` fájlt a [Releases](../../releases) oldalról.
-2. Csomagold ki bárhova, például az Asztalra (jobb gomb → Az összes kibontása). Ne a zipből indítsd.
-3. Zárd be a játékot.
-4. Indítsd el a **`TELEPITES.bat`** fájlt. Magától megkeresi a játékot. Ha nem találja, bekéri a játék `Image` mappájának helyét.
-5. A játék nyelve maradjon **angol**, mert a magyar szöveg az angol helyére kerül.
+1. Windows 64 bites rendszer és a Steam-kiadás szükséges. A játék nyelvét a Steamben állítsd **angolra**. A játék meghajtóján legyen legalább 1,3 GB szabad hely.
+2. Zárd be a játékot és az indítóját.
+3. A fenti ZIP-et csomagold ki bárhova, például az Asztalra. Jobb kattintás után válaszd az **Az összes kibontása** lehetőséget. A teljes mappára szükség van. A GitHub „Source code” ZIP-je csak a forráskódot tartalmazza.
+4. A kibontott mappában indítsd el a **`TELEPITES.bat`** fájlt. A telepítő megkeresi a játékot. Ha nem találja, add meg a játék `Image` mappájának teljes elérési útját.
+5. Várd meg a sikeres telepítésről szóló üzenetet, majd indítsd el a játékot a Steamből.
 
-Ha újratelepítetted a játékot, vagy visszaállt angolra, indítsd el újra a `TELEPITES.bat` fájlt.
+Ha újratelepítetted a játékot, vagy a Steam fájlellenőrzése visszaállította az angol szöveget, futtasd újra a telepítőt. Ha egy frissítés vagy másik mod miatt a játékfájlok eltérnek a támogatott verziótól, a telepítő leáll.
+
+Az Epic Games-kiadás támogatása tervben van. Konzolos változat nem készül.
 
 ## Eltávolítás
 
-Indítsd el az **`ELTAVOLITAS.bat`** fájlt, ez visszaállítja az eredeti angolt.
+Zárd be a játékot és az indítóját, majd a telepítéshez használt csomagban indítsd el az **`ELTAVOLITAS.bat`** fájlt. Ez a csomagban szereplő részeket visszaállítja angolra. A mentéseidhez nem nyúl.

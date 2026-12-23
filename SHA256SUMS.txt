@@ -1,0 +1,2 @@
+1770e6fd882ba7eb965133a7832a093fdb014574e90f0d7c05f7beff8de181d0  KH_Magyaritas_KH1_0.1.0-beta.1.zip
+e71ef8d1e9dffdbc0c011ef3990b3f76dff1d573733df33b83224f9e3dcdfbd7  KH_Magyaritas_Kozos_0.1.0-beta.1.zip
