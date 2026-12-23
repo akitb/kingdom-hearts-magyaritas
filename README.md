@@ -4,6 +4,17 @@ Ingyenes, **gépi (AI) magyar fordítás** a Steames **KINGDOM HEARTS -HD 1.5+2.
 
 > **⚠️ Még készül, egyelőre nincs mit letölteni.** Az első változat a [Releases](../../releases) oldalon fog megjelenni.
 
+## Hol tart a fordítás?
+
+| Játék | Állapot |
+|---|---|
+| Kingdom Hearts Final Mix (KH1) | fordítás alatt, kb. 35% |
+| Kingdom Hearts Re:Chain of Memories | még nem kezdődött el |
+| Kingdom Hearts II Final Mix | még nem kezdődött el |
+| Kingdom Hearts 358/2 Days (filmek) | még nem kezdődött el |
+| Kingdom Hearts Birth by Sleep Final Mix | még nem kezdődött el |
+| Kingdom Hearts Re:coded (filmek) | még nem kezdődött el |
+
 ## Telepítés
 
 1. Töltsd le a legújabb `.zip` fájlt a [Releases](../../releases) oldalról.
