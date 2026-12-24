@@ -30,3 +30,7 @@ Ha a telepítő nem találja a játékot, add meg neki a játék `Image` mappáj
 | 358/2 Days (filmek) | Kész |
 | Birth by Sleep Final Mix | Kész (a képekre rajzolt feliratok angolok) |
 | Re:coded (filmek) | Kész |
+
+## Hibát találtál?
+
+**[Írd meg itt](https://github.com/akitb/kingdom-hearts-magyaritas/discussions/1)**, képet is tehetsz mellé. GitHub-fiók kell hozzá.
