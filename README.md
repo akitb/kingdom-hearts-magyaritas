@@ -1,6 +1,6 @@
 # Kingdom Hearts magyarítás (KH1, Re:CoM, KH2, Days, BbS, Re:coded)
 
-Ingyenes, gépi (AI) magyar fordítás a **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** PC-s kiadásához. Még tesztverzió, lehetnek benne hibák. Csak a Steames verzióval volt tesztelve.
+Ingyenes, gépi (AI) magyar fordítás a **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** gyűjteményhez. **A Steames verzióhoz készült**, és csak azzal volt tesztelve. Még tesztverzió, lehetnek benne hibák.
 
 ## Letöltés
 
