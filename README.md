@@ -4,9 +4,9 @@ Ingyenes, gépi (AI) magyar fordítás a **KINGDOM HEARTS -HD 1.5+2.5 ReMIX-** g
 
 ## Letöltés
 
-**[Minden, ami eddig kész (ezt ajánljuk)](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.2-beta.1/KH_Magyaritas_Kozos_0.3.2-beta.1.zip)**
+**[Minden, ami eddig kész (ezt ajánljuk)](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.3-beta.1/KH_Magyaritas_Kozos_0.3.3-beta.1.zip)**
 
-Külön is letölthető: [KH1](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.2-beta.1/KH_Magyaritas_KH1_0.3.2-beta.1.zip) · [Re:Chain of Memories](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.2-beta.1/KH_Magyaritas_ReCoM_0.3.2-beta.1.zip) · [KH2](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.2-beta.1/KH_Magyaritas_KH2_0.3.2-beta.1.zip) · [újdonságok](https://github.com/akitb/kingdom-hearts-magyaritas/releases/tag/v0.3.2-beta.1)
+Külön is letölthető: [KH1](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.3-beta.1/KH_Magyaritas_KH1_0.3.3-beta.1.zip) · [Re:Chain of Memories](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.3-beta.1/KH_Magyaritas_ReCoM_0.3.3-beta.1.zip) · [KH2](https://github.com/akitb/kingdom-hearts-magyaritas/releases/download/v0.3.3-beta.1/KH_Magyaritas_KH2_0.3.3-beta.1.zip) · [újdonságok](https://github.com/akitb/kingdom-hearts-magyaritas/releases/tag/v0.3.3-beta.1)
 
 ## Telepítés
 
