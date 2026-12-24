@@ -23,7 +23,8 @@ DIGEST = '@DIGEST@'
 TITLE = 'KINGDOM HEARTS -HD 1.5+2.5 ReMIX-'
 KH1 = {'dt/kh1_first','dt/kh1_second','dt/kh1_third','dt/kh1_fourth','dt/Theater'}
 KH2 = {'dt/kh2_first','dt/kh2_fifth'}
-SETS = {'KH1':KH1, 'ReCoM':{'dt/Recom'}, 'KH2':KH2, 'Kozos':KH1|KH2|{'dt/Recom','SettingMenu'}}
+BBS = {'dt/bbs_first','dt/bbs_third','dt/bbs_fourth'}
+SETS = {'KH1':KH1, 'ReCoM':{'dt/Recom'}, 'KH2':KH2, 'DaysReCoded':{'Mare'}, 'BbS':BBS, 'Kozos':KH1|KH2|BBS|{'dt/Recom','Mare','SettingMenu'}}
 CHUNK = 4 * 1024 * 1024
 
 
